@@ -2,7 +2,13 @@
 
 Página web estática, hecha con HTML y CSS, que reúne los manuales del sistema de residencia del Instituto Tecnológico de las Américas (ITLA).
 
-**Autora:** Yomairy Mercedes – Matrícula 2026-0084
+**Autores:** 
+Yomairy Mercedes – Matrícula 2026-0084
+Wilkin Matos - Matricula 2026-1162
+Alondra Alcantara - Matricula 2026-0149
+Christopher Sosa - Matricula 2026-0199
+Breidy Martinez - Matricula 2026-0189
+Joshua Mariano - Matricula 2026-0119
 
 ## Contenido de la página
 
